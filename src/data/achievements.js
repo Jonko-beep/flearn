@@ -100,6 +100,14 @@ export const achievements = [
     condition: "categoryMastered:options",
   },
   {
+    id: "futures-graduate",
+    title: "Futures Graduate",
+    description: "Master every lesson in Futures & Forwards",
+    emoji: "🐼",
+    xpBonus: 200,
+    condition: "categoryMastered:futures",
+  },
+  {
     id: "tool-time",
     title: "Tool Time",
     description: "Try the compound interest visualizer",

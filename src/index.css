@@ -34,6 +34,7 @@
   --cat-estate: 233 164 74;
   --cat-options: 86 172 240;
   --cat-bonds: 150 200 84;
+  --cat-futures: 206 128 238;
   --cat-align: 236 120 170;
   --cat: var(--accent-ink);
 }
@@ -63,6 +64,7 @@
   --cat-estate: 180 104 12;
   --cat-options: 18 116 192;
   --cat-bonds: 72 118 22;
+  --cat-futures: 148 52 182;
   --cat-align: 196 60 120;
 }
 

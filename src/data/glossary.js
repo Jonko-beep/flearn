@@ -853,6 +853,189 @@ export const glossary = [
     categoryId: "options",
     lessonId: "options-risk",
   },
+
+  // ── Futures & Forwards ─────────────────────────────────────────────────
+  {
+    term: "Forward contract",
+    definition:
+      "A private agreement made today to buy or sell something at a set price on a set future date. Both sides must go through with it, whatever the market price does in the meantime.",
+    categoryId: "futures",
+    lessonId: "forwards-basics",
+  },
+  {
+    term: "Long position",
+    definition:
+      "Being the buyer in a contract, or owning an asset. A long position makes money when the price goes up.",
+    categoryId: "futures",
+    lessonId: "forwards-basics",
+  },
+  {
+    term: "Short position",
+    definition:
+      "Being the seller in a contract. A short futures position makes money when the price goes down, and you don't need to own the commodity to take one.",
+    categoryId: "futures",
+    lessonId: "forwards-basics",
+  },
+  {
+    term: "Counterparty risk",
+    definition:
+      "The chance that the other side of a deal won't pay or deliver as promised. It's the main weakness of private forwards, and the problem a futures clearinghouse exists to solve.",
+    categoryId: "futures",
+    lessonId: "forwards-basics",
+  },
+  {
+    term: "Futures contract",
+    definition:
+      "A standardized agreement to buy or sell a set amount of something at a set price on a future date, traded on an exchange and backed by a clearinghouse. Gains and losses are settled in cash every day.",
+    categoryId: "futures",
+    lessonId: "futures-basics",
+  },
+  {
+    term: "Clearinghouse",
+    definition:
+      "The organization that stands in the middle of every futures trade, acting as buyer to every seller and seller to every buyer. It collects margin and settles gains and losses daily so no one has to trust a stranger.",
+    categoryId: "futures",
+    lessonId: "futures-basics",
+  },
+  {
+    term: "Contract multiplier",
+    definition:
+      "The number that turns a futures price into dollars: 5,000 bushels for corn, 1,000 barrels for crude oil, or $5 per point for the Micro E-mini S&P 500.",
+    categoryId: "futures",
+    lessonId: "futures-basics",
+  },
+  {
+    term: "Notional value",
+    definition:
+      "The full dollar value a contract controls: price × multiplier. One Micro E-mini S&P 500 with the index at 6,000 has a notional value of $30,000, far more than the margin it takes to open.",
+    categoryId: "futures",
+    lessonId: "futures-basics",
+  },
+  {
+    term: "Physical delivery",
+    definition:
+      "Settling a futures contract by actually handing over the goods, like grain at a warehouse or oil at a pipeline hub. Most traders close their positions before it comes to that.",
+    categoryId: "futures",
+    lessonId: "futures-basics",
+  },
+  {
+    term: "Cash settlement",
+    definition:
+      "Settling a contract by paying the price difference in cash instead of delivering anything. Stock index futures settle this way.",
+    categoryId: "futures",
+    lessonId: "futures-basics",
+  },
+  {
+    term: "CFTC",
+    definition:
+      "The Commodity Futures Trading Commission, the U.S. agency that regulates futures markets. Congress created it in 1974.",
+    categoryId: "futures",
+    lessonId: "futures-basics",
+  },
+  {
+    term: "Initial margin",
+    definition:
+      "The deposit you must put up to open a futures position. It's collateral against losses, not a down payment, and it's usually a small slice of the contract's full value.",
+    categoryId: "futures",
+    lessonId: "margin-mark-to-market",
+  },
+  {
+    term: "Maintenance margin",
+    definition:
+      "The lowest your futures account can fall before you get a margin call. It sits a little below the initial margin.",
+    categoryId: "futures",
+    lessonId: "margin-mark-to-market",
+  },
+  {
+    term: "Margin call",
+    definition:
+      "A demand to add cash when your account falls below the maintenance margin, bringing it back up to the initial margin. If you don't pay, your broker closes your position.",
+    categoryId: "futures",
+    lessonId: "margin-mark-to-market",
+  },
+  {
+    term: "Mark-to-market",
+    definition:
+      "Re-pricing every futures position at the end of each trading day and moving that day's gains and losses between accounts in cash. Losses get paid as they happen, not at the end.",
+    categoryId: "futures",
+    lessonId: "margin-mark-to-market",
+  },
+  {
+    term: "Settlement price",
+    definition:
+      "The official end-of-day price the exchange sets for each futures contract. It's the price used to mark every position to market.",
+    categoryId: "futures",
+    lessonId: "margin-mark-to-market",
+  },
+  {
+    term: "Hedger",
+    definition:
+      "Someone who uses futures to reduce a price risk they already have, like a farmer selling corn futures before harvest or an airline buying fuel-linked contracts.",
+    categoryId: "futures",
+    lessonId: "hedging-futures",
+  },
+  {
+    term: "Speculator",
+    definition:
+      "A trader who takes on price risk to try to profit from it, with no crop to sell or fuel to buy. Speculators take the other side of hedgers' trades and keep markets easy to trade.",
+    categoryId: "futures",
+    lessonId: "hedging-futures",
+  },
+  {
+    term: "Basis",
+    definition:
+      "The gap between a local cash price and the futures price. Because it moves around, a hedge never locks in a price perfectly: it trades price risk for the smaller basis risk.",
+    categoryId: "futures",
+    lessonId: "hedging-futures",
+  },
+  {
+    term: "Spot price",
+    definition: "The price of something for delivery right now, as opposed to a futures price for delivery later.",
+    categoryId: "futures",
+    lessonId: "futures-pricing-rolling",
+  },
+  {
+    term: "Cost of carry",
+    definition:
+      "What it costs to buy something now and hold it until later: lost interest plus storage, minus any income it pays. It explains why futures prices usually differ from the spot price.",
+    categoryId: "futures",
+    lessonId: "futures-pricing-rolling",
+  },
+  {
+    term: "Contango",
+    definition:
+      "When futures for later months cost more than futures for nearer months. Funds that keep rolling their futures lose a little each time in contango.",
+    categoryId: "futures",
+    lessonId: "futures-pricing-rolling",
+  },
+  {
+    term: "Backwardation",
+    definition:
+      "When futures for later months cost less than futures for nearer months, usually because something is scarce right now. Rolling in backwardation works in a fund's favor.",
+    categoryId: "futures",
+    lessonId: "futures-pricing-rolling",
+  },
+  {
+    term: "Convergence",
+    definition:
+      "The way a futures price moves toward the spot price as the contract nears expiration. On the last day, the two have to meet.",
+    categoryId: "futures",
+    lessonId: "futures-pricing-rolling",
+  },
+  {
+    term: "Rolling a futures contract",
+    definition:
+      "Selling a contract that's about to expire and buying a later one to stay invested. In contango, every roll sells low and buys high, a cost called roll drag.",
+    categoryId: "futures",
+    lessonId: "futures-pricing-rolling",
+  },
+  {
+    term: "Micro futures contract",
+    definition:
+      "A smaller version of a popular futures contract, like the Micro E-mini S&P 500 at one-tenth the size of the E-mini. Smaller, but still leveraged.",
+    categoryId: "futures",
+    lessonId: "futures-risk",
+  },
 ];
 
 // Glossary terms taught by a given lesson, in the order they're defined.

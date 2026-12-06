@@ -69,6 +69,8 @@ const HUES = {
   options: "options",
   "#0ea5e9": "options",
   "#3b82f6": "options",
+  futures: "futures",
+  "#c026d3": "futures",
   align: "align",
   "#ec4899": "align",
   "#dc2626": "align",
