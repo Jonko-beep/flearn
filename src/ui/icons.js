@@ -31,6 +31,8 @@ import {
   Building2,
   Landmark,
   Compass,
+  Handshake,
+  Gauge,
 } from "lucide-react";
 
 export const CATEGORY_ICONS = {
@@ -39,6 +41,7 @@ export const CATEGORY_ICONS = {
   "real-estate-loans": House,
   "fixed-income": Landmark,
   options: Target,
+  futures: Handshake,
 };
 
 export const ACHIEVEMENT_ICONS = {
@@ -54,6 +57,7 @@ export const ACHIEVEMENT_ICONS = {
   "real-estate-graduate": House,
   "bonds-graduate": Landmark,
   "options-graduate": Target,
+  "futures-graduate": Handshake,
   "tool-time": Wrench,
   scholar: GraduationCap,
 };
@@ -65,6 +69,7 @@ export const TOOL_ICONS = {
   mortgage: House,
   paycheck: Receipt,
   options: Target,
+  futures: Gauge,
 };
 
 // the money thinkers in the alignment quiz, by slug

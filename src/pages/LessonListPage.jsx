@@ -23,6 +23,12 @@ const PRACTICE = {
     title: "Options payoff visualizer",
     blurb: "See what a call, put, or covered call is worth at expiration — no money at risk.",
   },
+  futures: {
+    to: "/tools/futures",
+    icon: TOOL_ICONS.futures,
+    title: "Futures margin simulator",
+    blurb: "Step through two weeks of daily settlements and watch margin calls happen — no money at risk.",
+  },
 };
 
 export default function LessonListPage() {

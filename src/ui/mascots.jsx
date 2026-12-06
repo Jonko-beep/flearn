@@ -5,13 +5,22 @@
 const INK = "#2a1f1a";
 const SHINE = "rgba(255,255,255,0.14)";
 
-const BY_EMOJI = { "🦭": "walrus", "🐻": "bear", "🐿️": "chipmunk", "🐿": "chipmunk", "🦊": "fox", "🦡": "badger" };
+const BY_EMOJI = {
+  "🦭": "walrus",
+  "🐻": "bear",
+  "🐿️": "chipmunk",
+  "🐿": "chipmunk",
+  "🦊": "fox",
+  "🦡": "badger",
+  "🐼": "panda",
+};
 const BY_COURSE = {
   investing: "walrus",
   "saving-budgeting": "bear",
   "real-estate-loans": "chipmunk",
   "fixed-income": "badger",
   options: "fox",
+  futures: "panda",
 };
 // Level titles in lib/gamification.js, in order.
 const BY_LEVEL = ["bear", "chipmunk", "bear", "walrus", "fox"];
@@ -22,6 +31,7 @@ export const MASCOT_NAMES = {
   chipmunk: "Charlie the Chipmunk",
   fox: "Fischer the Fox",
   badger: "Bill the Badger",
+  panda: "Paul the Panda",
 };
 
 /** Resolve a mascot id from an id, a course id, or one of the old emoji faces. */
@@ -198,7 +208,39 @@ function Badger({ happy }) {
   );
 }
 
-const DRAWINGS = { walrus: Walrus, bear: Bear, chipmunk: Chipmunk, fox: Fox, badger: Badger };
+function Panda({ happy }) {
+  const patch = "#2b2a2e";
+  return (
+    <g>
+      <circle cx="29" cy="37" r="13.5" fill={patch} />
+      <circle cx="91" cy="37" r="13.5" fill={patch} />
+      <ellipse cx="60" cy="65" rx="40" ry="37" fill="#f7f4ee" />
+      <ellipse cx="50" cy="40" rx="16" ry="6" fill="#ffffff" opacity="0.6" />
+      {/* the panda patches droop outward from the nose */}
+      <ellipse cx="44" cy="59" rx="10" ry="13.5" transform="rotate(32 44 59)" fill={patch} />
+      <ellipse cx="76" cy="59" rx="10" ry="13.5" transform="rotate(-32 76 59)" fill={patch} />
+      {/* small light rings keep the eyes readable on the dark patches */}
+      <circle cx="45.5" cy="57" r="5.3" fill="#f7f4ee" />
+      <circle cx="74.5" cy="57" r="5.3" fill="#f7f4ee" />
+      <Eye x={45.5} y={57} r={3.6} happy={happy} />
+      <Eye x={74.5} y={57} r={3.6} happy={happy} />
+      <Blush x={30} y={76} />
+      <Blush x={90} y={76} />
+      <ellipse cx="60" cy="77" rx="7" ry="5" fill={INK} />
+      <ellipse cx="57.6" cy="75.4" rx="2.2" ry="1.2" fill="#fff" opacity="0.5" />
+      <path d="M60 82 v3 M54 87 q3 3 6 0 q3 3 6 0" fill="none" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
+      {/* Paul's bamboo snack, held in the corner of his mouth */}
+      <g transform="rotate(-16 66 88)">
+        <rect x="64" y="85" width="33" height="6" rx="3" fill="#6aa84f" />
+        <rect x="79" y="85" width="2.2" height="6" fill="#4c8a35" />
+        <path d="M94 86 q7 -10 15 -8 q-5 9 -15 8 Z" fill="#8cc65f" />
+        <path d="M92 90 q9 2 13 9 q-9 0 -13 -9 Z" fill="#7cb956" />
+      </g>
+    </g>
+  );
+}
+
+const DRAWINGS = { walrus: Walrus, bear: Bear, chipmunk: Chipmunk, fox: Fox, badger: Badger, panda: Panda };
 
 /** A mascot face. `who` takes a mascot id, a course id, or a legacy emoji. */
 export function Mascot({ who, size = 64, happy = false, className, title }) {

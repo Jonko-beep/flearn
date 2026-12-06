@@ -6,7 +6,14 @@ import { TOOL_ICONS } from "../ui/icons.js";
 import { MASCOT_NAMES } from "../ui/mascots.jsx";
 
 // Which guide runs each tool, by the tool's course colour.
-const MASCOT_OF_HUE = { investing: "walrus", saving: "bear", estate: "chipmunk", options: "fox", bonds: "badger" };
+const MASCOT_OF_HUE = {
+  investing: "walrus",
+  saving: "bear",
+  estate: "chipmunk",
+  options: "fox",
+  bonds: "badger",
+  futures: "panda",
+};
 
 const TOOLS = [
   {
@@ -62,6 +69,15 @@ const TOOLS = [
     tag: "Simulator",
     description:
       "Fischer charts what a call, put, covered call, cash-secured put, or protective put is worth at expiration — breakeven, max loss, and how it compares with just owning the shares.",
+  },
+  {
+    id: "futures",
+    to: "/tools/futures",
+    hue: "futures",
+    title: "Futures margin simulator",
+    tag: "Simulator",
+    description:
+      "Paul walks a futures position through two weeks of daily settlements, so you can watch leverage, mark-to-market, and margin calls happen with no money at risk.",
   },
 ];
 

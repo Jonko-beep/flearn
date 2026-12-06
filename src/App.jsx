@@ -24,6 +24,7 @@ const DebtPage = lazy(() => import("./pages/DebtPage.jsx"));
 const MortgagePage = lazy(() => import("./pages/MortgagePage.jsx"));
 const PaycheckPage = lazy(() => import("./pages/PaycheckPage.jsx"));
 const OptionsPage = lazy(() => import("./pages/OptionsPage.jsx"));
+const FuturesPage = lazy(() => import("./pages/FuturesPage.jsx"));
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -75,6 +76,7 @@ export default function App() {
           <Route path="/tools/mortgage" element={lazily(MortgagePage)} />
           <Route path="/tools/paycheck" element={lazily(PaycheckPage)} />
           <Route path="/tools/options" element={lazily(OptionsPage)} />
+          <Route path="/tools/futures" element={lazily(FuturesPage)} />
         </Route>
 
         <Route path="*" element={<Navigate to="/" replace />} />

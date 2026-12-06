@@ -4,6 +4,7 @@
 // mascot placeholder instead.
 
 import { bondsCategory } from "./bondsCategory.js";
+import { futuresCategory } from "./futuresCategory.js";
 import { optionsCategory } from "./optionsCategory.js";
 
 export const MASTERY_THRESHOLD = 70;
@@ -2250,6 +2251,7 @@ export const categories = [
   },
   bondsCategory,
   optionsCategory,
+  futuresCategory,
 ];
 
 export function getCategory(categoryId) {
